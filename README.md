@@ -7,7 +7,6 @@ A modern QBCore stash resource for FiveM with support for:
 - `ox_lib`
 - `oxmysql`
 
-This build keeps the stash workflow intact while removing legacy conversion code and old config aliases.
 
 ## Features
 
