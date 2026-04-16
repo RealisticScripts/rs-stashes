@@ -22,13 +22,13 @@ Config.Stashes = { -- Feel free to add as many props as you like
 }
 
 Config.DiscordLogging = {
-    enabled = true, -- Master Discord logging switch
+    enabled = false, -- Master Discord logging switch
 
-    StashesBotName = 'RS Stashes',
-    StashesWebhook = 'https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN',  -- Logs stash create, edit, delete
+     StashesBotName = 'RS Stashes',
+    StashesWebhook = 'https://discord.com/api/webhooks/placeholder',  -- Logs stash create, edit, delete
     
     ActivityBotName = 'RS Stash Activity',
-    ActivityWebhook = 'https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN', -- Logs stash activity
+    ActivityWebhook = 'https://discord.com/api/webhooks/placeholder', -- Logs stash activity
 
     
     botAvatar = '',
